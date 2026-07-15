@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Anant Devliyal<br>I am a Fresher<br>I am looking forward to the Industry level experience<br>as well i have completed an internship of 2 months.<br> 
+I am Anant Devliyal<br>I am a Fresher<br>I am looking forward to the Industry level experience<br>as well i have completed 2 internship of 3 months.<br> 
 
 
 ## 🌐 Socials:
